@@ -1,0 +1,5 @@
+{
+  "name": "The Overnight Question Wheel",
+  "description": "A web application to facilitate a creative and intellectual brainstorming habit. Users curate questions, spin a wheel at night to select one, and brainstorm on it first thing in the morning in a distraction-free environment.",
+  "requestFramePermissions": []
+}
